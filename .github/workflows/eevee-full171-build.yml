@@ -144,7 +144,7 @@ jobs:
           git init pokeemerald-expansion-stage8d
           cd pokeemerald-expansion-stage8d
           git remote add origin https://github.com/rh-hideout/pokeemerald-expansion.git
-          git fetch --depth 1 origin 12ea582019465cd83062558d325a956789187669
+          git fetch --depth 1 origin refs/tags/expansion/1.17.2
           git checkout FETCH_HEAD
       - name: Attempt compile (NOT Evergreen)
         shell: bash
